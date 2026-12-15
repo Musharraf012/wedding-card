@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #f7f4ea;
+  --color-cream: #efe9da;
+  --color-sage: #66714a;
+  --color-olive: #343a28;
+  --color-olive-deep: #2c3122;
+  --color-cocoa: #3a2b1e;
+  --color-ink: #3d4330;
+  --color-gold: #c29b6e;      /* on dark backgrounds */
+  --color-gold-dark: #7d6030; /* on light backgrounds */
+  --color-blush: #d9aca0;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Pinyon Script", cursive;
+  --font-sans: "Jost", system-ui, sans-serif;
+  --font-arabic: "Amiri", serif;
+}
+
+html { background: #2c3122; }
+body {
+  background: #dcddd0;
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* paper grain over flat colour */
+.grain { background-image: url("/art/grain.webp"); background-size: 240px; }
+.tile  { background-image: url("/art/tile.webp"); background-size: 90px; }
+
+.label {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+}
+
+.btn {
+  display: flex;
+  min-height: 46px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  border: 1px solid color-mix(in srgb, var(--color-gold) 70%, transparent);
+  padding: 0.6rem 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  cursor: pointer;
+}
+.btn-solid { background: var(--color-gold); color: var(--color-olive-deep); font-weight: 500; }
+
+:focus-visible { outline: 2px solid var(--color-gold-dark); outline-offset: 3px; }
+
+@keyframes petal-fall {
+  0%   { transform: translate3d(0, -8vh, 0) rotate(0deg); opacity: 0; }
+  10%  { opacity: 0.45; }
+  50%  { transform: translate3d(28px, 50vh, 0) rotate(180deg); }
+  90%  { opacity: 0.35; }
+  100% { transform: translate3d(-12px, 108vh, 0) rotate(360deg); opacity: 0; }
+}
+.petal {
+  position: absolute;
+  top: 0;
+  border-radius: 100% 0 100% 0;
+  background: linear-gradient(135deg, #fffdf6, #e3c98c);
+  animation: petal-fall linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .petal { display: none; }
+}
