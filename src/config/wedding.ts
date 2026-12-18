@@ -37,8 +37,8 @@ export const wedding = {
   brideParents: v(process.env.NEXT_PUBLIC_BRIDE_PARENTS, "D/o Mr. Imran & Mrs. Sana Rahman"),
   groomParents: v(process.env.NEXT_PUBLIC_GROOM_PARENTS, "S/o Mr. Faisal & Mrs. Huma Siddiqui"),
   monogram: {
-    first: v(process.env.NEXT_PUBLIC_MONOGRAM_FIRST, initial(bride)),
-    second: v(process.env.NEXT_PUBLIC_MONOGRAM_SECOND, initial(groom)),
+    first: v(process.env.NEXT_PUBLIC_MONOGRAM_FIRST, initial(groom)),
+    second: v(process.env.NEXT_PUBLIC_MONOGRAM_SECOND, initial(bride)),
   },
 
   verse: {
@@ -91,7 +91,7 @@ export const wedding = {
 
   /** Replace the files in /public, or change the paths here. */
   assets: {
-    music: v(process.env.NEXT_PUBLIC_MUSIC_PATH, "/audio/background.mpeg"),
+    music: v(process.env.NEXT_PUBLIC_MUSIC_PATH, "/audio/background.mp3"),
     hero: "/art/hero.webp",
     backdrop: "/art/backdrop.webp",
     divider: "/art/divider.webp",

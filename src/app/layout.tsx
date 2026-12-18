@@ -15,7 +15,7 @@ import { formatDate } from "@/lib/event";
 const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 const siteUrl = wedding.siteUrl || (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
 
-const title = `${wedding.bride} & ${wedding.groom} | Wedding Invitation`;
+const title = `${wedding.groom} & ${wedding.bride} | Wedding Invitation`;
 const description = `${wedding.family.name} invites you to celebrate on ${formatDate(wedding.countdownTo)}.`;
 
 export const metadata: Metadata = {

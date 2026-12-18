@@ -12,7 +12,7 @@ export const formatTime = (iso: string) =>
 /** 20270214T053000Z */
 const stamp = (iso: string) => new Date(iso).toISOString().replace(/[-:]|\.\d{3}/g, "");
 
-const summary = (e: WeddingEvent) => `${e.title}: ${wedding.bride} & ${wedding.groom}`;
+const summary = (e: WeddingEvent) => `${e.title}: ${wedding.groom} & ${wedding.bride}`;
 const place = (e: WeddingEvent) => `${e.venue}, ${e.address}`;
 
 export const mapsLink = (e: WeddingEvent) =>

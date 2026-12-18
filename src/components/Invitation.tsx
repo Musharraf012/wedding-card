@@ -64,8 +64,8 @@ export default function Invitation() {
   };
 
   const couple = [
-    [wedding.bride, wedding.brideParents],
     [wedding.groom, wedding.groomParents],
+    [wedding.bride, wedding.brideParents],
   ];
   const dots = new Intl.DateTimeFormat("en-GB", { timeZone: wedding.timeZone }).format(new Date(wedding.countdownTo)).replaceAll("/", " · ");
 
@@ -126,7 +126,7 @@ export default function Invitation() {
           <div className="relative">
             <Reveal>
               <p className="font-script text-[3.2rem] leading-tight">
-                <span className="whitespace-nowrap">{wedding.bride}</span> <span className="text-3xl">&amp;</span> <span className="whitespace-nowrap">{wedding.groom}</span>
+                <span className="whitespace-nowrap">{wedding.groom}</span> <span className="text-3xl">&amp;</span> <span className="whitespace-nowrap">{wedding.bride}</span>
               </p>
               <Divider />
               <p className="text-xl tracking-[0.3em]">{dots}</p>

@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 import { wedding } from "@/config/wedding";
 import { formatDate } from "@/lib/event";
 
-export const alt = `${wedding.bride} & ${wedding.groom} wedding invitation`;
+export const alt = `${wedding.groom} & ${wedding.bride} wedding invitation`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,7 +28,7 @@ export default async function OgImage() {
         >
           <div style={{ fontSize: 34, letterSpacing: 10, color: "#84672a" }}>WEDDING INVITATION</div>
           <div style={{ fontFamily: "Script", fontSize: 126, marginTop: 18, padding: "0 30px" }}>
-            {`${wedding.bride} & ${wedding.groom}`}
+            {`${wedding.groom} & ${wedding.bride}`}
           </div>
           <div style={{ width: 220, height: 2, background: "#c29b6e", marginTop: 26 }} />
           <div style={{ fontSize: 42, marginTop: 26 }}>{formatDate(wedding.countdownTo)}</div>

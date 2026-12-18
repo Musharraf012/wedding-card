@@ -28,9 +28,9 @@ export default function Hero({ opened }: { opened: boolean }) {
           <Image src={wedding.assets.divider} width={600} height={60} alt="" unoptimized className="my-2 h-auto w-40" />
         </motion.div>
         <h1 className="flex flex-col items-center font-script text-sage">
-          <motion.span variants={item} className="px-3 text-[4.2rem] leading-[1.1]">{wedding.bride}</motion.span>
-          <motion.span variants={item} className="label text-gold-dark">and</motion.span>
           <motion.span variants={item} className="px-3 text-[4.2rem] leading-[1.1]">{wedding.groom}</motion.span>
+          <motion.span variants={item} className="label text-gold-dark">and</motion.span>
+          <motion.span variants={item} className="px-3 text-[4.2rem] leading-[1.1]">{wedding.bride}</motion.span>
         </h1>
         <motion.div variants={item}>
           <Image src={wedding.assets.divider} width={600} height={60} alt="" unoptimized className="mt-3 h-auto w-40" />
