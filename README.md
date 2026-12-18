@@ -12,7 +12,7 @@ npm run dev      # http://localhost:3000
    - Locally: copy it to `.env.local`.
    - On Vercel: Project > Settings > Environment Variables, then **Redeploy** (they are applied at build time, so a change only shows after a redeploy).
    - Anything left empty uses the sample value in `src/config/wedding.ts`.
-2. Replace `public/audio/background.mp3` with audio you have the right to use.
+2. Replace `public/audio/background.mpeg` with audio you have the right to use.
 3. Replace the images in `public/art/` with your own WebP files.
 4. Colours and fonts are at the top of `src/app/globals.css`. `npm run art` regenerates the placeholder art (and overwrites files with the same names).
 

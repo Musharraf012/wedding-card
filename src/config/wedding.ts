@@ -91,7 +91,7 @@ export const wedding = {
 
   /** Replace the files in /public, or change the paths here. */
   assets: {
-    music: v(process.env.NEXT_PUBLIC_MUSIC_PATH, "/audio/background.mp3"),
+    music: v(process.env.NEXT_PUBLIC_MUSIC_PATH, "/audio/background.mpeg"),
     hero: "/art/hero.webp",
     backdrop: "/art/backdrop.webp",
     divider: "/art/divider.webp",
